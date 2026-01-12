@@ -1,0 +1,22 @@
+<nav class="navbar">
+  <div class="nav-container">
+    <a routerLink="/" class="nav-titulo">Gestión de Productos</a>
+    
+    <ul class="nav-links">
+      <li>
+        <a routerLink="/" 
+           routerLinkActive="active"
+           [routerLinkActiveOptions]="{exact: true}">
+           Listado
+        </a>
+      </li>
+      <li>
+        <a routerLink="/crear" 
+           routerLinkActive="active"
+           [routerLinkActiveOptions]="{exact: true}">
+           Crear Producto
+        </a>
+      </li>
+    </ul>
+  </div>
+</nav>

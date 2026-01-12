@@ -1,0 +1,40 @@
+<div class="container">
+  <div class="header-actions">
+    <h2>Listado de Productos</h2>
+  </div>
+
+  <div class="table-container">
+    <table *ngIf="productos.length > 0; else noData">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Descripción</th>
+          <th>Precio</th>
+          <th>Stock</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let p of productos">
+          <td>{{ p.id }}</td>
+          <td>{{ p.descripcion }}</td>
+          <td>{{ p.precio }} € </td>
+          <td>{{ p.stock }}</td>
+          <td>
+            <div class="table-actions">
+              <a [routerLink]="['/detalle', p.id]" class="btn-link">Ver</a>
+              <a [routerLink]="['/editar', p.id]" class="btn-link">Editar</a>
+              <button (click)="eliminar(p.id!)" class="btn-danger-link">Eliminar</button>
+            </div>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <ng-template #noData>
+    <div class="empty-state">
+      <p>No hay productos disponibles en este momento.</p>
+    </div>
+  </ng-template>
+</div>

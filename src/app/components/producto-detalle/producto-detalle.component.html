@@ -1,0 +1,28 @@
+<div class="container">
+  <div class="header-actions">
+    <h2>Detalles del Producto</h2>
+  </div>
+  
+  <div class="detail-card" *ngIf="producto">
+    <div class="detail-row">
+      <span>ID:</span>
+      <strong>{{ producto.id }}</strong>
+    </div>
+    <div class="detail-row">
+      <span>Descripción:</span>
+      <strong>{{ producto.descripcion }}</strong>
+    </div>
+    <div class="detail-row">
+      <span>Precio:</span>
+      <strong>{{ producto.precio }} €</strong>
+    </div>
+    <div class="detail-row">
+      <span>Stock:</span>
+      <strong>{{ producto.stock }} unidades</strong>
+    </div>
+
+    <div class="table-actions">
+      <a routerLink="/" class="btn-link">Volver al listado</a>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,25 @@
+.container {
+  margin: 40px auto; 
+  padding: 0 20px; 
+  max-width: 1100px;
+}
+
+.header-actions {
+  margin-bottom: 30px; 
+}
+
+.table-actions {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.btn-link, .btn-danger-link {
+  display: inline-block;
+  padding: 5px 8px;
+  text-decoration: none;
+}
+
+.btn-danger-link {
+  margin-left: 5px;
+}
